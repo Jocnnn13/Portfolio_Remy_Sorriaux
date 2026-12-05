@@ -14,7 +14,6 @@
   <span class="boom-text">Click here !</span>
 </div>
 
-<!-- Fenêtre du jeu -->
 <div id="game-modal">
   <div class="portal-door left"></div>
   <div class="portal-door right"></div>
@@ -30,7 +29,7 @@
   </div>
 </div>
 
-<!-- Menu du haut -->
+
 <header class="header">
   <nav class="nav">
     <h1 class="h1">
@@ -74,7 +73,6 @@
   <div class="cercle"></div>
 </section>
 
-<!-- Grand titre "Hello" -->
 <section class="hero-section">
   <div class="fond-fixe">
     <h1 id="pressure-title">Hello</h1>
@@ -82,7 +80,6 @@
   <div class="trail"></div>
 </section>
 
-<!-- Présentation -->
 <div class="introduction">
   <h1 class="main-title">
     <span class="indent-line">My name is Rémy, a young</span><br>
@@ -102,7 +99,6 @@
   </div>
 </div>
 
-<!-- Filtres de catégories -->
 <section>
   <div class="container_loop content-grid">
     <div class="loop_One category-item active" data-filter="all">
@@ -132,11 +128,10 @@
   </div>
 </section>
 
-<!-- Grille des projets : 2 colonnes -->
 <section class="rand-grid">
   <div class="project-grid" id="projectGrid">
 
-    <!-- ===== COLONNE GAUCHE ===== -->
+    <!--colonne de gauche-->
     <div class="project-col">
 
       <!-- 3D -->
@@ -162,7 +157,7 @@
         <p>To find my previous work-study position, I decided to model a solar panel to showcase my 3D modeling skills. I kept the design simple and experimented with a new style for the photovoltaic cells.</p>
       </a>
 
-      <!-- Posters -->
+      <!-- Affiches -->
 
       <a class="project-card" href="#" data-category="posters" data-hide-in-all>
         <figure><img src="elements/Affiche 8.webp" alt="Poster Tout & Bon"></figure>
@@ -233,7 +228,7 @@
         </a>
       </div>
 
-      <!-- Coding -->
+      <!-- Code-->
       <div class="project-pair">
         <a class="project-card" href="#" data-category="coding" data-hide-in-all>
           <figure><img src="elements/Affiche 13.webp" alt="Poster Photography seminar (1)"></figure>
@@ -260,7 +255,7 @@
         <p>Posters</p>
       </a>
 
-      <!-- Graphic charts (chaque projet a plusieurs images dans data-slides) -->
+      <!-- charte graphique -->
       <a class="project-card" href="#" data-category="graphic" data-hide-in-all
          data-slides="elements/Aubelle - affiche 1.webp|elements/Aubelle - affiche 6.webp|elements/Aubelle - affiche 2.webp|elements/Aubelle - affiche 3.webp|elements/Aubelle - affiche 4.webp|elements/Aubelle - affiche 5.webp|elements/Aubelle - affiche 7.webp">
         <figure><img src="elements/Aubelle - affiche 0.webp" alt="Aubelle"></figure>
@@ -296,7 +291,7 @@
         <p>Posters</p>
       </a>
 
-      <!-- video -->
+      <!-- vidéo -->
 
       <a class="project-card" href="#" data-category="video" data-hide-in-all
          data-slides="https://vimeo.com/1246687212">
@@ -314,7 +309,7 @@
         <p>Posters</p>
       </a>
 
-      <!-- Illustrations -->
+      <!--Illustrations-->
 
       <a class="project-card" href="#" data-category="Illustration" data-hide-in-all>
         <figure><img src="elements/Illustration seven.webp" alt="Illustration Seven"></figure>
@@ -349,7 +344,7 @@
 
     </div>
 
-    <!-- ===== COLONNE DROITE ===== -->
+    <!--colonne de droite-->
     <div class="project-col">
 
       <!-- 3D -->
@@ -377,7 +372,7 @@
         <p>Posters — Graphic Charts</p>
       </a>
 
-      <!-- Posters -->
+      <!-- affiche -->
       <div class="project-pair">
         <a class="project-card" href="#" data-category="posters" data-hide-in-all>
           <figure><img src="elements/Affiche 3.webp" alt="Titre du projet 3"></figure>
@@ -469,7 +464,7 @@
         <p>Posters — Graphic Charts</p>
       </a>
 
-      <!-- Coding -->
+      <!-- code -->
       <a class="project-card" href="#" data-category="coding all">
         <figure><img src="elements/Affiche 14.webp" alt="Flower"></figure>
         <h3>Flower</h3>
@@ -482,7 +477,7 @@
         <p>Posters — Graphic Charts</p>
       </a>
 
-      <!-- Graphic charts -->
+      <!--charte graphique -->
       <a class="project-card" href="#" data-category="graphic" data-hide-in-all
          data-slides="elements/Aca - affiche 2.webp|elements/Aca - affiche 3.webp|elements/Aca - affiche 4.webp|elements/Aca - affiche 5.webp|elements/Aca - affiche 6.webp">
         <figure><img src="elements/Aca - affiche 0.webp" alt="Aca"></figure>
@@ -519,7 +514,7 @@
         <p>Posters</p>
       </a>
 
-      <!-- video -->
+      <!-- vidéo -->
 
       <a class="project-card" href="#" data-category="video" data-hide-in-all
          data-slides="https://vimeo.com/1246687212">
@@ -573,7 +568,6 @@
   </div>
 </section>
 
-<!-- Cube qui suit la souris -->
 <div id="cursor-cube">
   <div class="face front"></div>
   <div class="face back"></div>
@@ -583,7 +577,6 @@
   <div class="face bottom"></div>
 </div>
 
-<!-- Bouton + pour télécharger le CV -->
 <div class="cv-bloc">
   <div class="cv-wrapper" onmouseleave="startCVTimer()" onmouseenter="stopCVTimer()">
     <div class="circle-plus" onclick="toggleCV()">+</div>
@@ -610,7 +603,6 @@
   </div>
 </footer>
 
-<!-- Fenêtre qui s'ouvre quand on clique sur un projet -->
 <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
   <button class="pm-close" type="button" aria-label="Fermer">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
@@ -634,7 +626,6 @@
 
 <script src="some.js"></script>
 
-<!-- Défilement fluide (Lenis) -->
 <script src="https://unpkg.com/lenis@1.1.5/dist/lenis.min.js"></script>
 <script>
   const lenis = new Lenis();
