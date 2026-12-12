@@ -348,8 +348,8 @@ body.is-3d #cursor-cube { transform: rotateX(-30deg) rotateY(45deg) scale(1.5); 
   margin-top: 14px;
 }
 .project-card p {
-  font-size: clamp(13px, 0.85vw, 16px);
-  color: #7d7d7d;
+  font-size: clamp(14px, 0.85vw, 16px);
+  color: #c0c0c0;
   margin-top: 4px;
 }
 
@@ -394,7 +394,7 @@ body.is-3d #cursor-cube { transform: rotateX(-30deg) rotateY(45deg) scale(1.5); 
   color: #fff;
 }
 
-/* slides */
+
 .pm-stage { position: relative; width: 100%; }
 .pm-viewport { overflow: hidden; width: 100%; }
 .pm-track {
