@@ -573,3 +573,38 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "ArrowLeft") go(current - 1);
   });
 });
+
+// Vidéos qui se lancent toutes seules : préchargées au chargement de la page
+document.addEventListener("DOMContentLoaded", () => {
+  const autoVideos = document.querySelectorAll("iframe[data-autoplay-src]");
+  if (!autoVideos.length) return;
+
+  const send = (iframe, method, value) => {
+    if (!iframe.contentWindow) return;
+    iframe.contentWindow.postMessage(
+      JSON.stringify(value === undefined ? { method } : { method, value }),
+      "*",
+    );
+  };
+
+  autoVideos.forEach((iframe) => {
+    iframe.src = iframe.dataset.autoplaySrc;
+  });
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const iframe = entry.target;
+        if (entry.isIntersecting) {
+          send(iframe, "setCurrentTime", 0);
+          send(iframe, "play");
+        } else {
+          send(iframe, "pause");
+        }
+      });
+    },
+    { threshold: 0.35 },
+  );
+
+  autoVideos.forEach((v) => io.observe(v));
+});

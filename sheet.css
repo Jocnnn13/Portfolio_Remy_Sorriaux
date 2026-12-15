@@ -447,6 +447,25 @@ body.is-3d #cursor-cube { transform: rotateX(-30deg) rotateY(45deg) scale(1.5); 
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
+
+.project-card:has(> figure.video-wrap) {
+  width: 100%;
+}
+.project-card figure.video-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #1c1c1c;
+}
+.project-card figure.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+
 .pm-prev { left: clamp(8px, 2.5vw, 32px); }
 .pm-next { right: clamp(8px, 2.5vw, 32px); }
 .pm-arrow.is-hidden { opacity: 0; pointer-events: none; }
