@@ -428,6 +428,7 @@ document.addEventListener("DOMContentLoaded", () => {
       muted: AUTOPLAY_MUTED ? "1" : "0",
     });
     if (hash) params.set("h", hash);
+    if (/[?&]background=1/.test(url)) params.set("background", "1");
     return `https://player.vimeo.com/video/${m[1]}?${params}`;
   }
 
